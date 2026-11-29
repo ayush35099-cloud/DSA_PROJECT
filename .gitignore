@@ -1,0 +1,35 @@
+# Compiled Binaries & Object Files
+*.exe
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+*.out
+
+# Build Directories
+build/
+bin/
+out/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# IDE / Editor Folders
+.vscode/
+.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# System & OS Files
+.DS_Store
+Thumbs.db
+
+# Temporary / Scratch Files
+*.tmp
+*.log
+scratch/
